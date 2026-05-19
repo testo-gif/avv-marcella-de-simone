@@ -10,7 +10,7 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--navy:#1a2744;--gold:#c9a84c;--gold-light:#e8c96a;--cream:#faf8f3;--text:#2d3748}
-body{font-family:'Inter',sans-serif;color:var(--text);background:#fff}
+body{font-family:'Inter',sans-serif;color:var(--text);background:#fff;padding-top:40px}
 
 /* HERO */
 .hero{position:relative;height:100vh;min-height:580px;background:var(--navy);display:flex;align-items:center;justify-content:center;overflow:hidden}
@@ -85,9 +85,11 @@ nav.scrolled{background:var(--navy);box-shadow:0 2px 20px rgba(0,0,0,0.3)}
 .contact-value a{color:var(--gold);text-decoration:none}
 
 /* BANNER */
-.banner{background:linear-gradient(135deg,var(--navy),#2c3e6e);padding:80px 24px;text-align:center;color:#fff}
-.banner h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.6rem,3vw,2.6rem);font-weight:600;margin-bottom:16px}
-.banner p{color:rgba(255,255,255,0.7);margin-bottom:32px;font-size:16px}
+#buy-banner{position:fixed;top:0;left:0;width:100%;background:#000;color:#fff;z-index:9999;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+#buy-banner p{font-size:14px;margin:0}
+#buy-banner a.stripe{background:#ff4d00;color:#fff;text-decoration:none;padding:8px 18px;border-radius:4px;font-size:13px;font-weight:500;white-space:nowrap;flex-shrink:0}
+@media(max-width:600px){#buy-banner .dt{display:none}}
+@media(min-width:601px){#buy-banner .mob{display:none}}
 
 /* FOOTER */
 footer{background:#111827;color:rgba(255,255,255,0.5);padding:32px 24px;text-align:center;font-size:13px}
@@ -123,7 +125,7 @@ footer a{color:rgba(255,255,255,0.4);text-decoration:none}
 </nav>
 
 <section class="hero">
-  <div class="hero-bg"><img src="https://maps.googleapis.com/maps/api/place/photo?maxwidth=1200&photoreference=Ab43m-t-XaJ7AZOh8EKq6_k9ZOd6BlCt5EKe7nJ1kE4LiBogZFpwNsNR8jHuwlp3xSN3mhdNo2Z5-rmbPJe-WRGe8iRwmmJ2N7l-1u0_D9KRrBeW0ycpEWZIZuqIVHKGYFhDPHLS358AUkA_6_fsZagJYVp1eGmsctjGTk3ojicldr0oZixngcGtiR_QzH1K8Gp6Sqx90NnT3g7oCjOr__LzWnI1D-XtZ4HtN--u0_U4j2BxQ5dp2LpX9exGPV3hQhIoKQwZohvf0_wMbbUUDSGPWEPpDH_pH0tB5BabPOIANtyxIQ&key=AIzaSyCYXbAb5oATfgJRzDY7v7_wNhQ6F7PltAM" alt="Avv. Marcella de Simone" style="width:100%;height:100%;object-fit:cover;opacity:0.35"></div>
+  <div class="hero-bg"><img src="https://maps.googleapis.com/maps/api/place/photo?maxwidth=1200&photoreference=Ab43m-slX4fIpuveyTXPDkKPEVAjKmHPTyze52dja_8oA0k22SNClykjvoP3VWy4TgT4hnXv7nbeHbcZeVLbzfONsNUIbm1YGg4_l6TygZzPUYKZJ1-ctOPob7EBT_SmIE4X359tG_juELvySm2ROEjLeUmJuFoH7km8MNjmsX8e7McLwScKhWuiroQZ5hXWxoo9ICzpE035V787BxPJzxOh9KjD-nt_1RzutlngnWY2Pm8Pz_0Xl-RefXwPbK_DciVfadGXwZ7pMUeeNXrFd9cZx45slN6rZiYYJt2UQyrYF6A0Mw&key=AIzaSyCYXbAb5oATfgJRzDY7v7_wNhQ6F7PltAM" alt="Avv. Marcella de Simone" style="width:100%;height:100%;object-fit:cover;opacity:0.35"></div>
   <div class="hero-overlay"></div>
   <div class="hero-content">
     <div class="hero-badge">Avvocato esperto in diritto di famiglia · Bologna</div>
@@ -150,7 +152,7 @@ footer a{color:rgba(255,255,255,0.4);text-decoration:none}
         </div>
       </div>
       <div class="about-img">
-        <img src="https://maps.googleapis.com/maps/api/place/photo?maxwidth=700&photoreference=Ab43m-vZfXdNskAha1o-jD3nhNBnQCgvIwe-yljBKecZsDrbccmpKBbYtPl3qK1eUo1bfp0ZeIyWMmO7PCPMlxBndnBBhHhQmfGtknU__lvATULspylJP7H1oSH8SfFwZGhOSo185DNTh50MqagqHTeOhbUwkueEphQgpvOvC8kvUHGMFp_HSwulxwytYUZJMC_AbH6RC0K1Vw3AdHQGogsWf4_jr-NHW6UZBPROLeAgUZoxPeUXkbVifpVAxK2TeTforQezQEJ-SC2T976JwkLa_5mCE9agrzpRisqEqTcMCGNKgA&key=AIzaSyCYXbAb5oATfgJRzDY7v7_wNhQ6F7PltAM" alt="Avv. Marcella de Simone">
+        <img src="https://maps.googleapis.com/maps/api/place/photo?maxwidth=700&photoreference=Ab43m-tngpZdSSOL5KAebGTGfl7L62L31ALOJ-LCnoLX5rHrSmciYLz7LhD0HWmqZ_XC7nNqvbwFSPpi_KL0I4rZYJG-aKRMS1YISY9CUel4w1272CRWM4IQPE6L3nVPY_gjh2ofruKIG8t1w20mtrHHaG3rYrtyCZSt1rIlhYlUsT-z4t9wr37OkdfFuhjaQ7zy0h5Z7-4Cdc8SfbwwJhxO1SelvrzT8kgRbPqMLgUTc_u9mXQ31TelFHIJjcht3SfgvF_Bi4sHqYF1LaouSdFViq7-oHNKzMOrhd5-1Y4y_aIbWA&key=AIzaSyCYXbAb5oATfgJRzDY7v7_wNhQ6F7PltAM" alt="Avv. Marcella de Simone">
       </div>
     </div>
   </div>
@@ -160,7 +162,7 @@ footer a{color:rgba(255,255,255,0.4);text-decoration:none}
   <div class="container">
     <h2 class="section-title">Servizi offerti</h2>
     <div class="services-grid"><div class="service-item"><div class="service-icon">⚖</div><span>Consulenza legale</span></div><div class="service-item"><div class="service-icon">⚖</div><span>Diritto civile</span></div><div class="service-item"><div class="service-icon">⚖</div><span>Diritto del lavoro</span></div><div class="service-item"><div class="service-icon">⚖</div><span>Diritto penale</span></div><div class="service-item"><div class="service-icon">⚖</div><span>Recupero crediti</span></div><div class="service-item"><div class="service-icon">⚖</div><span>Contrattualistica</span></div></div>
-    <div class="photo-grid"><div class="photo-item" style="background-image:url('https://maps.googleapis.com/maps/api/place/photo?maxwidth=600&photoreference=Ab43m-vZfXdNskAha1o-jD3nhNBnQCgvIwe-yljBKecZsDrbccmpKBbYtPl3qK1eUo1bfp0ZeIyWMmO7PCPMlxBndnBBhHhQmfGtknU__lvATULspylJP7H1oSH8SfFwZGhOSo185DNTh50MqagqHTeOhbUwkueEphQgpvOvC8kvUHGMFp_HSwulxwytYUZJMC_AbH6RC0K1Vw3AdHQGogsWf4_jr-NHW6UZBPROLeAgUZoxPeUXkbVifpVAxK2TeTforQezQEJ-SC2T976JwkLa_5mCE9agrzpRisqEqTcMCGNKgA&key=AIzaSyCYXbAb5oATfgJRzDY7v7_wNhQ6F7PltAM')"></div><div class="photo-item" style="background-image:url('https://maps.googleapis.com/maps/api/place/photo?maxwidth=600&photoreference=Ab43m-sUYSHVhwBE0VV7LPe3-a_igcycV4N9l3lWEK3ViwQgiCKPj4G2kMF6zW8RrEztursSZ9GfF-i3QR1YA9Z_wBOTzxWj929y8PQaYIJJyvyfDgXE4ovbRBXOmPnLqx9X0qkmhjq3ODHjxhNy4D2upnlgsIJ_uLw4cyxupy_EW02quHqrh7_pFgeu5uqOKZnknKv01rLNVzLRlzsuBRV5d7dJYHY_3DdThTSdtkZQTk5T06smSHCAop-KvKYrom8phdHTFaQxRFVos6LaiPbF454JVlRcnbnJHGU2kFEFkWeX00Qws6N56Y1sAhHJ5J7CRFwZF5JfW4Z70qQ1liPGIcxu7oUDyVrmtCI2SqIYxScSl2aQqukvo6GUllK9IeIKHU-h1Aa7AyasF-AGPe8kOHoVRx_gS_-suEb4-xHdonsIPQ&key=AIzaSyCYXbAb5oATfgJRzDY7v7_wNhQ6F7PltAM')"></div></div>
+    <div class="photo-grid"><div class="photo-item" style="background-image:url('https://maps.googleapis.com/maps/api/place/photo?maxwidth=600&photoreference=Ab43m-tngpZdSSOL5KAebGTGfl7L62L31ALOJ-LCnoLX5rHrSmciYLz7LhD0HWmqZ_XC7nNqvbwFSPpi_KL0I4rZYJG-aKRMS1YISY9CUel4w1272CRWM4IQPE6L3nVPY_gjh2ofruKIG8t1w20mtrHHaG3rYrtyCZSt1rIlhYlUsT-z4t9wr37OkdfFuhjaQ7zy0h5Z7-4Cdc8SfbwwJhxO1SelvrzT8kgRbPqMLgUTc_u9mXQ31TelFHIJjcht3SfgvF_Bi4sHqYF1LaouSdFViq7-oHNKzMOrhd5-1Y4y_aIbWA&key=AIzaSyCYXbAb5oATfgJRzDY7v7_wNhQ6F7PltAM')"></div><div class="photo-item" style="background-image:url('https://maps.googleapis.com/maps/api/place/photo?maxwidth=600&photoreference=Ab43m-v2yXRtnc0qEuKi4QoVgbUNw27GB0-x6Z3omzT43NN-B7f2HFPLqsiSWtsz8uLOMQ_3az8cGIFfVguZMiPsLqx4jXaZorwu1qXuAEA5K4OUbDDrbhOJLUPX4idPPAAv9R9SUucG6bqkb07-5uFe697ohpOxUiPYu-sBzVeQKfPMH8vED1ziO0XdFGL5X1R8JwpvYKQpzl-uQbG5wPdO0vxzdUf36QNidjv70wETJ9h2IAnkVAvN6fSC2Sd4X9bfIA-dRIYUkqw8_J3Nq2KQZ0U5eEQ8H_9sKgjVNfCcMGApQp2H2eMJiMROHf7cjPgQ3paxg_Bz_1GCA0m_JWzsOBjfjwaQNF1m4xGQ9HPrSzZpkmOa0ylLXfESZR4AaHUos7G2Gor5IWqAz4IMwUrS_XMVQwEgyxRwAvYspdMWMEGZHw&key=AIzaSyCYXbAb5oATfgJRzDY7v7_wNhQ6F7PltAM')"></div></div>
   </div>
 </section>
 
@@ -279,16 +281,19 @@ footer a{color:rgba(255,255,255,0.4);text-decoration:none}
       <div class="contact-card"><div class="contact-icon">📞</div><div class="contact-label">Telefono</div><div class="contact-value"><a href="tel:+39 347 973 2280">+39 347 973 2280</a></div></div>
       <div class="contact-card"><div class="contact-icon">📍</div><div class="contact-label">Indirizzo</div><div class="contact-value">Via Garibaldi,  7, 40124 Bologna</div></div>
       <div class="contact-card"><div class="contact-icon">🏛</div><div class="contact-label">Specializzazione</div><div class="contact-value">Avvocato esperto in diritto di famiglia</div></div>
+      <div class="contact-card" style="text-align:left">
+  <div class="contact-icon" style="text-align:center">🕐</div>
+  <div class="contact-label" style="text-align:center;margin-bottom:12px">Orari</div>
+  <table style="font-size:13px;width:100%"><tr><td style="padding:5px 16px 5px 0;">Lunedì</td><td style="color:rgba(255,255,255,0.8);">09–17</td></tr><tr><td style="padding:5px 16px 5px 0;font-weight:700;color:var(--gold)">Martedì</td><td style="color:#fff;font-weight:700;color:var(--gold)">09–17</td></tr><tr><td style="padding:5px 16px 5px 0;">Mercoledì</td><td style="color:rgba(255,255,255,0.8);">09–17</td></tr><tr><td style="padding:5px 16px 5px 0;">Giovedì</td><td style="color:rgba(255,255,255,0.8);">09–17</td></tr><tr><td style="padding:5px 16px 5px 0;">Venerdì</td><td style="color:rgba(255,255,255,0.8);">09–13</td></tr><tr><td style="padding:5px 16px 5px 0;">Sabato</td><td style="color:#e53e3e;">Chiuso</td></tr><tr><td style="padding:5px 16px 5px 0;">Domenica</td><td style="color:#e53e3e;">Chiuso</td></tr></table>
+</div>
     </div>
   </div>
 </section>
 
-<div class="banner">
-  <div class="container">
-    <h2>Vuoi un sito come questo per il tuo studio?</h2>
-    <p>Simplo crea siti web professionali in 24 ore per studi legali, notai e professionisti.</p>
-    <a href="https://buy.stripe.com/8x25kC7mo39M0bN1Mv1B601" class="btn-primary">Scopri Simplo →</a>
-  </div>
+<div id="buy-banner">
+  <p class="dt">Ti piace questo sito? Il tuo potrebbe essere identico — online in 5 giorni per €99</p>
+  <p class="mob">Vuoi un sito così? €99</p>
+  <a href="https://buy.stripe.com/8x25kC7mo39M0bN1Mv1B601" target="_blank" class="stripe">Inizia ora →</a>
 </div>
 
 <footer>
